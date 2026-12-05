@@ -5,7 +5,7 @@ class Solution: # mian class
         left = 0
         right = len(nums) - 1
 
-        while left < right:
+        while left < right:           
 
             mid = left + (right - left) // 2                   
 
