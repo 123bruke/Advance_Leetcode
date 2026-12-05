@@ -1,4 +1,4 @@
-# hard letcode problem of binary search
+# hard letcode problem of binary search , binary serching solved leetcode problem
 class Solution:
     def findMin(self, nums: List[int]) -> int:
 
