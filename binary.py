@@ -1,5 +1,5 @@
 # hard letcode problem of binary search , binary serching solved leetcode problem
-class Solution:
+class Solution: # mian class 
     def findMin(self, nums: List[int]) -> int:
 
         left = 0
@@ -19,3 +19,4 @@ class Solution:
                 right -= 1
 
         return nums[left]
+        
